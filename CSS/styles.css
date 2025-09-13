@@ -1,0 +1,84 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  
+body{
+  background-color: #F3F3FF;
+}
+h1{
+  text-align: center;
+  padding-top:20px;
+}
+}
+.container{
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-bottom: 30px;
+}
+.clock{
+  width: 350px;
+  height: 350px;
+  display: flex;
+  justify-content: center;
+  position: relative;
+  align-items: center;
+  background-image: url("../images/clock.jpg");
+  background-size: cover;
+}
+.clock::before{
+  content: "";
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  background-color: #55769b;;
+  border-radius: 50%;
+  z-index: 4;
+}
+.clock .sec, 
+.clock .min, 
+.clock .hour{
+  width: 180px;
+  height: 180px;
+  display: flex;
+  justify-content: center;
+  position: absolute; 
+  
+
+
+}
+.sec::before{
+  content: "";
+  position: absolute;
+  width: 2px;
+  height: 120px;
+  background-color: #336f17;
+  border-radius: 6px 6px 0 0;
+  z-index: 3;
+  margin-top: 5px;
+}
+
+.min::before {
+  content: "";
+  position: absolute;
+  width: 3px;             
+  height: 67px;          
+  background-color: black;  
+  border-radius: 6px 6px 0 0 ;
+  z-index: 2;
+  margin-top: 15px;
+}
+
+.hour::before {
+  content: "";
+  position: absolute;
+  width: 6px;             
+  height: 57px;          
+  background-color: red;  
+  border-radius: 6px 6px 0 0;
+  z-index: 2;
+  margin-top:25px;
+}
+
